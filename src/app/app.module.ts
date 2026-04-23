@@ -1,18 +1,24 @@
-import { NgModule } from '@angular/core';
-import { BrowserModule } from '@angular/platform-browser';
+import { Component } from '@angular/core';
 
-import { AppRoutingModule } from './app-routing.module';
-import { AppComponent } from './app.component';
+import { HeaderComponent } from './components/header/header.component';
+import { HeroComponent } from './components/hero/hero.component';
+import { MoviesComponent } from './components/movies/movies.component';
+import { BenefitsComponent } from './components/benefits/benefits.component';
+import { ContactComponent } from './components/contact/contact.component';
+import { FooterComponent } from './components/footer/footer.component';
 
-@NgModule({
-  declarations: [
-    AppComponent
-  ],
+@Component({
+  selector: 'app-root',
+  standalone: true,
   imports: [
-    BrowserModule,
-    AppRoutingModule
+    HeaderComponent,
+    HeroComponent,
+    MoviesComponent,
+    BenefitsComponent,
+    ContactComponent,
+    FooterComponent
   ],
-  providers: [],
-  bootstrap: [AppComponent]
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css']
 })
-export class AppModule { }
+export class AppComponent {}

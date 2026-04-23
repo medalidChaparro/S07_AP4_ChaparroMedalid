@@ -1,0 +1,12 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: black;
+}
+
+nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}

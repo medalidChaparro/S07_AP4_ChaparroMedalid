@@ -1,0 +1,12 @@
+<section class="movies-section">
+  <h2>Películas y Series Populares</h2>
+  <div class="movies-grid">
+    <div class="card" *ngFor="let movie of movies">
+      <img [src]="movie.image" [alt]="movie.title" class="movie-img">
+      <div class="card-content">
+        <h3>{{ movie.title }}</h3>
+        <p>{{ movie.genre }}</p>
+      </div>
+    </div>
+  </div>
+</section>

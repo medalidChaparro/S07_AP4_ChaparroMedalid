@@ -1,0 +1,56 @@
+.contact-section {
+  padding: 60px 20px;
+  background-color: #0a0a0a;
+  color: white;
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 600px; /* Evita que el formulario se estire demasiado */
+  margin: 0 auto;   /* Lo centra en la pantalla */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;        /* Espacio uniforme entre elementos */
+}
+
+/* Fila para Nombre y Correo */
+.form-group {
+  display: flex;
+  gap: 15px;       /* Espacio entre los dos cuadros */
+}
+
+/* Estilo para todos los campos */
+input, textarea {
+  flex: 1;         /* Hace que midan lo mismo */
+  padding: 12px;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: white;
+  font-family: inherit;
+}
+
+/* El botón ahora tendrá un tamaño normal */
+.btn-send {
+  background-color: #e50914;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  width: fit-content; /* El botón solo mide lo que dice su texto */
+  margin: 10px auto 0; /* Lo centra solito */
+  transition: 0.3s;
+}
+
+.btn-send:hover {
+  background-color: #b20710;
+}
+
+/* Para que en celulares no se vea amontonado */
+@media (max-width: 480px) {
+  .form-group {
+    flex-direction: column;
+  }
+}
